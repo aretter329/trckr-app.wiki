@@ -21,11 +21,11 @@ As of 9/27:
 - Programs are now 'connected' to their authors 
 
 Next goals: 
-**- enforce user authorization for all pages (except login) **
+- ### enforce user authorization for all pages (except login)
 - update mutations for program creation - completed 9/30
 - determine model structure for programs - completed 10/1
-**- finalize program creation front-end  **
-**- begin work on program editing functionality **
+- ### finalize program creation front-end 
+- ### begin work on program editing functionality 
 
 As of 10/6: 
 - updated mutations for program creation (one mutation rather than multiple chained smaller ones) 
@@ -43,9 +43,9 @@ As of 10/29:
 - Athletes can record / see their completed workouts 
 
 Next Goals: 
-**- Allow coaches to see who has completed the workouts **
-**- Add detail to programs/workouts to assign calendar dates  **
-**- Allow athletes to edit workouts after completing them **
-  **- only allow one 'attempt' at a workout for a given day of a program (you can only do day 1 workout 1 once)**
+- Allow coaches to see who has completed the workouts 
+- Add detail to programs/workouts to assign calendar dates  
+- Allow athletes to edit workouts after completing them 
+  - only allow one 'attempt' at a workout for a given day of a program (you can only do day 1 workout 1 once)**
 
 
